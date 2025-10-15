@@ -250,7 +250,7 @@ use Source\Models\Auth;
 											</span>
 											<div class="menu-sub menu-sub-lg-down-accordion menu-sub-lg-dropdown menu-active-bg px-lg-2 py-lg-4 w-lg-225px">
 												<div class="menu-item">
-													<a class="menu-link" href="apps/ecommerce/catalog/products.html">
+													<a class="menu-link" href="<?=url("app/equipamento")?>">
 														<span class="menu-bullet">
 															<span class="bullet bullet-dot"></span>
 														</span>
@@ -258,7 +258,7 @@ use Source\Models\Auth;
 													</a>
 													</div>
 												<div class="menu-item">
-													<a class="menu-link" href="apps/ecommerce/catalog/categories.html">
+													<a class="menu-link" href="<?= url("app/equipamentos") ?>">
 														<span class="menu-bullet">
 															<span class="bullet bullet-dot"></span>
 														</span>
